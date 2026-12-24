@@ -23,7 +23,7 @@
     "googleapis": "^48.0.0",
     "handlebars": "^4.7.6",
     "helmet": "^3.22.0",
-    "html-minifier": "^4.0.0",
+    "html-minifier": "^5.0.1",
     "juice": "^6.0.0",
     "mailgun-js": "^0.22.0",
     "mysql": "^2.18.1",
